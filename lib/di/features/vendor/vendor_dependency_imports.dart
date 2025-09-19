@@ -1,0 +1,29 @@
+import 'package:get_it/get_it.dart';
+import 'package:picksapart/core/services/hive/vendor_parts_overview_data_caching.dart';
+import 'package:picksapart/features/vendor/vendor_account/data/datasource/remote_data_source/vendor_profile_remote_data_source.dart';
+import 'package:picksapart/features/vendor/vendor_account/data/repository/vendor_account_repository_impl.dart';
+import 'package:picksapart/features/vendor/vendor_account/domain/repositories/vendor_account_repository.dart';
+import 'package:picksapart/features/vendor/vendor_account/domain/use_cases/get_profile_by_id_usecase.dart';
+import 'package:picksapart/features/vendor/vendor_account/domain/use_cases/vendor_profiles_usecase.dart';
+import 'package:picksapart/features/vendor/vendor_account/presentation/bloc/vendor_account_bloc.dart';
+import 'package:picksapart/features/vendor/vendor_parts_listing/data/datasource/local_data_source/get_inventory_local_datasource.dart';
+import 'package:picksapart/features/vendor/vendor_parts_listing/data/datasource/local_data_source/make_model_local_datasource.dart';
+import 'package:picksapart/features/vendor/vendor_parts_listing/data/datasource/remote_data_source/vendor_part_listing_remote_data_source.dart';
+import 'package:picksapart/features/vendor/vendor_parts_listing/data/repository/vendor_part_listing_repository_impl.dart';
+import 'package:picksapart/features/vendor/vendor_parts_listing/domain/repositories/vendor_part_listing_repository.dart';
+import 'package:picksapart/features/vendor/vendor_parts_listing/domain/use_cases/part_listing_usecases/add_part_images_usecase.dart';
+import 'package:picksapart/features/vendor/vendor_parts_listing/domain/use_cases/part_listing_usecases/add_parts_usecase.dart';
+import 'package:picksapart/features/vendor/vendor_parts_listing/domain/use_cases/part_listing_usecases/all_parts_usecase.dart';
+import 'package:picksapart/features/vendor/vendor_parts_listing/domain/use_cases/part_listing_usecases/get_inventroy_category_usecase.dart';
+import 'package:picksapart/features/vendor/vendor_parts_listing/domain/use_cases/part_listing_usecases/get_part_category_use_case.dart';
+import 'package:picksapart/features/vendor/vendor_parts_listing/domain/use_cases/part_listing_usecases/update_part_usecase.dart';
+import 'package:picksapart/features/vendor/vendor_parts_listing/domain/use_cases/part_listing_usecases/vehicle_make_model_usecase.dart';
+import 'package:picksapart/features/vendor/vendor_parts_listing/domain/use_cases/part_listing_usecases/part_listing_channel_access_usecase.dart';
+import 'package:picksapart/features/vendor/vendor_parts_listing/domain/use_cases/shared/all_vendor_listed_part_usecase.dart';
+import 'package:picksapart/features/vendor/vendor_parts_listing/domain/use_cases/shared/vendor_notification_usecase.dart';
+import 'package:picksapart/features/vendor/vendor_parts_listing/presentation/bloc/part_listing_bloc/part_listing_bloc.dart';
+
+import '../../../features/vendor/vendor_parts_listing/data/datasource/local_data_source/vendor_all_parts_local_data_source.dart';
+import '../../../features/vendor/vendor_parts_listing/data/datasource/local_data_source/vendor_parts_local_datasource.dart';
+
+part 'vendor_dependency_injections.dart';

@@ -1,0 +1,24 @@
+import 'package:fpdart/fpdart.dart';
+import 'package:picksapart/core/error/failure.dart';
+import 'package:picksapart/core/usecase/usecase.dart';
+import 'package:picksapart/features/common/home_page/parts/domain/entities/vehicle_make_model_entity.dart';
+import 'package:picksapart/features/common/home_page/parts/domain/repositories/search_results_home_page_repository.dart';
+
+class CarMakeModelUseCase implements UseCase<VehicleModelEntity, NoParams> {
+  final SearchResultsHomePageRepository repository;
+
+  CarMakeModelUseCase({
+    required this.repository,
+  });
+
+  @override
+  Future<Either<Failure, VehicleModelEntity>> call(NoParams params) {
+    return repository.getVehicleMakeModel();
+  }
+}
+
+// no_params.dart
+
+class NoParams {
+  const NoParams();
+}
